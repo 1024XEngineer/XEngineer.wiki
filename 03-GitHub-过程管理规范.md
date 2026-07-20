@@ -12,6 +12,8 @@
 - 挂上本轮所有 Issue，完成度一眼可见。
 - 结束时把已完成的 Issue 整理进 Milestone 说明，形成本轮功能清单。
 
+不同阶段挂载的内容不同：MS1 主要挂战略决策、产品 Proposal、Live Demo 与用户验证记录；MS2 起再挂系统架构、MVP、CI 和功能开发 Issue。不要为了让 MS1 看起来像开发阶段而提前创建大量实现任务。
+
 > 参考 xgo 的 milestone「XGo v1.7」：<https://github.com/goplus/xgo/milestone/7> —— 目标、挂载 issue、完成度都在一处。
 
 ## 二、Issue
@@ -46,13 +48,13 @@ PR 的 Review 由助教和导师共同把关，也鼓励学员之间互相 Revie
 
 ### 设计草案的 Review
 
-产品设计文档、原型（含 live demo，即可交互的原型演示）等设计产出，其逐行评审可借助 PR 进行：将设计内容提交为 PR，利用行内评论逐条讨论。该 PR 只用于 Review、**不合并**；讨论定稿后把内容落回对应 Issue，并在 Issue 中附上该 PR 链接，此后 Issue 作为开发的起点与后续跟踪。
+产品设计文档、原型（含 Live Demo，即可交互的产品演示）等设计产出，其逐行评审可借助 PR 进行：将设计内容提交为 PR，利用行内评论逐条讨论。该 PR 只用于 Review、**不合并**；讨论定稿后把内容落回对应 Issue，并在 Issue 中附上该 PR 链接，此后 Issue 作为开发的起点与后续跟踪。MS1 Live Demo 的代码同样默认不合入正式工程。
 
-这类草案 PR 与系统架构的空骨架 PR 不同——后者是会合并入库的代码（见《架构设计规范》）。
+这类草案 PR 与 MS2 起的正式架构、MVP 或功能 PR 不同——后者达到合并标准后会进入主干（见《架构设计规范》）。
 
 ## 四、Release
 
-每个 Milestone 结束发一个 Release，对应可打 tag 的产出物。Release 描述写正规：列清本轮交付了哪些功能。
+MS1 结束时在 Milestone 说明中汇总战略决策、产品 Proposal、Live Demo 与验证结论，不要求为一次性 Demo 发正式 Release 或 Tag。从 MS2 开始，每个 Milestone 结束发一个 Release，对应可打 Tag 的工程版本；Release 描述列清本轮真实交付的功能与主要工程变化。
 
 > 参考 xgo 的规律发布节奏：v1.7.0 → v1.7.3（<https://github.com/goplus/xgo/releases>），每个版本描述都列清变更。
 
