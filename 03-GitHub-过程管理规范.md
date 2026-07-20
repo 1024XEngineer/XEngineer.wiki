@@ -12,7 +12,7 @@
 - 挂上本轮所有 Issue，完成度一眼可见。
 - 结束时把已完成的 Issue 整理进 Milestone 说明，形成本轮功能清单。
 
-不同阶段挂载的内容不同：MS1 主要挂战略决策、产品 Proposal、Live Demo 与用户验证记录；MS2 起再挂系统架构、MVP、CI 和功能开发 Issue。不要为了让 MS1 看起来像开发阶段而提前创建大量实现任务。
+不同阶段挂载的内容不同：MS1 主要挂战略决策、产品 Proposal、Live Demo 与用户验证记录；MS2 起再挂系统架构与产品 MVP 相关 Issue，并配置 CI。不要为了让 MS1 看起来像开发阶段而提前创建大量实现任务。
 
 > 参考 xgo 的 milestone「XGo v1.7」：<https://github.com/goplus/xgo/milestone/7> —— 目标、挂载 issue、完成度都在一处。
 
